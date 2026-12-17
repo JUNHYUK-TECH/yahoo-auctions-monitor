@@ -1,60 +1,15 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-17T20:51:26.519510+00:00",
+  "checked_at": "2026-12-17T23:58:46.294838+00:00",
   "new": [
     {
-      "id": "u1256677500",
+      "id": "q1256668112",
       "keyword": "Gibson",
-      "title": "092s☆Gibson Custom Shop ギブソン 1956 Les Paul Goldtop Reissue Gold Top 2024年製 P-90 レスポール エレキギター ※中古 現在 528,000円 ＋送料3,700円 0 2日",
-      "price": 528000,
-      "buyout": null,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/u1256677500"
-    },
-    {
-      "id": "d1256670478",
-      "keyword": "Gibson",
-      "title": "092s☆Gibson Custom Shop ギブソン Murphy Lab 1958 Les Paul Standard Light Aged Lemon Burst 2020年製 マーフィーラボ ※中古 現在 858,000円 ＋送料3,700円 0 2日",
-      "price": 858000,
-      "buyout": null,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/d1256670478"
-    },
-    {
-      "id": "c1256660863",
-      "keyword": "Gibson",
-      "title": "Gibson J45 アコースティックギター サンバーストカラー 現在 180,000円 即決 200,000円 送料未定 0 2日",
-      "price": 180000,
-      "buyout": 200000,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/c1256660863"
-    },
-    {
-      "id": "m1256660035",
-      "keyword": "Gibson",
-      "title": "Gibson J-45 Ebony アコースティックギター ブラック 現在 210,000円 即決 250,000円 送料未定 0 2日",
-      "price": 210000,
+      "title": "Gibson J-45 Ebony アコースティックギター ブラック 現在 220,000円 即決 250,000円 送料未定 0 3日",
+      "price": 220000,
       "buyout": 250000,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/m1256660035"
-    },
-    {
-      "id": "s1256627619",
-      "keyword": "Gibson",
-      "title": "1円～ Gibson ギブソン Les Paul Standard HCSB レスポール エレキギター ハードケース付き 音出し確認済 ※同梱不可 現在 101,200円 ＋送料3,500円 36 4日",
-      "price": 101200,
-      "buyout": null,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/s1256627619"
-    },
-    {
-      "id": "1256644242",
-      "keyword": "PRS",
-      "title": "092s☆Paul Reed Smith (PRS) ポールリードスミス SE Silver Sky Storm Gray シスバースカイ ストラトキャスター エレキギター ※中古 現在 118,000円 ＋送料3,700円 0 2日",
-      "price": 118000,
-      "buyout": null,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/1256644242"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/q1256668112"
     }
   ],
   "errors": [],
@@ -86,14 +41,14 @@
         {
           "page": 4,
           "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=151&n=50&s1=new&o1=d",
-          "links": 59,
-          "unique_added": 44
+          "links": 61,
+          "unique_added": 46
         },
         {
           "page": 5,
           "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=201&n=50&s1=new&o1=d",
-          "links": 61,
-          "unique_added": 46
+          "links": 59,
+          "unique_added": 44
         },
         {
           "page": 6,
@@ -105,53 +60,53 @@
     },
     "Gibson": {
       "pages": 5,
-      "links": 225,
-      "parsed": 225,
+      "links": 224,
+      "parsed": 224,
       "qualifying": 55,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?n=50&s1=new&o1=d",
-          "links": 67,
-          "unique_added": 67
+          "links": 64,
+          "unique_added": 64
         },
         {
           "page": 2,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=51&n=50&s1=new&o1=d",
-          "links": 64,
-          "unique_added": 40
+          "links": 67,
+          "unique_added": 43
         },
         {
           "page": 3,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=101&n=50&s1=new&o1=d",
           "links": 61,
-          "unique_added": 38
+          "unique_added": 37
         },
         {
           "page": 4,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=151&n=50&s1=new&o1=d",
-          "links": 62,
-          "unique_added": 38
+          "links": 61,
+          "unique_added": 37
         },
         {
           "page": 5,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=201&n=50&s1=new&o1=d",
-          "links": 42,
-          "unique_added": 42
+          "links": 43,
+          "unique_added": 43
         }
       ]
     },
     "PRS": {
       "pages": 1,
-      "links": 37,
-      "parsed": 37,
+      "links": 36,
+      "parsed": 36,
       "qualifying": 9,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/PRS/0?n=50&s1=new&o1=d",
-          "links": 37,
-          "unique_added": 37
+          "links": 36,
+          "unique_added": 36
         }
       ]
     },
@@ -171,15 +126,15 @@
     },
     "Nord": {
       "pages": 1,
-      "links": 45,
-      "parsed": 45,
+      "links": 44,
+      "parsed": 44,
       "qualifying": 1,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Nord/0?n=50&s1=new&o1=d",
-          "links": 45,
-          "unique_added": 45
+          "links": 44,
+          "unique_added": 44
         }
       ]
     },
@@ -226,7 +181,7 @@
       ]
     }
   },
-  "seen_count": 2456,
+  "seen_count": 2457,
   "initialized_keywords": [
     "Fender",
     "Fractal",
