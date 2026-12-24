@@ -1,162 +1,297 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-24T00:57:43.365129+00:00",
+  "checked_at": "2026-12-24T07:57:20.951670+00:00",
   "new": [
     {
-      "id": "v1257453990",
+      "id": "n1257537458",
       "keyword": "Gibson",
-      "title": "Gibson Custom Shop ES-335 カスタムショップ 2009年製 セミアコースティックギター サンバースト 現在 300,000円 送料未定 0 3日",
-      "price": 300000,
-      "buyout": null,
+      "title": "Gibson Firebird Platypus Heritage Cherry Sunburst【クリスマスセール！】 即決 278,000円 ＋送料1,870円 0 7日 未使用",
+      "price": 278000,
+      "buyout": 278000,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/v1257453990"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/n1257537458"
     },
     {
-      "id": "j1257461760",
+      "id": "v1257530448",
       "keyword": "Gibson",
-      "title": "Gibson USA Les Paul Standard 1993年製 エレキギター ケース付き ギブソン 中古 C11940684 現在 198,000円 ＋送料3,770円 0 1日",
+      "title": "Gibson Les Paul Studio Wine Red【クリスマスセール！】 即決 198,000円 ＋送料1,870円 0 6日 未使用",
       "price": 198000,
-      "buyout": null,
+      "buyout": 198000,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/j1257461760"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/v1257530448"
     },
     {
-      "id": "v1257458252",
+      "id": "f1257532589",
       "keyword": "Gibson",
-      "title": "Gibson Les Paul Deluxe 70s Gibson エレキギター Gold 現在 220,000円 ＋送料3,470円 1 7日",
+      "title": "Gibson Les Paul Studio Session Cherry【クリスマスセール！】 即決 248,000円 ＋送料1,870円 0 6日 未使用",
+      "price": 248000,
+      "buyout": 248000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/f1257532589"
+    },
+    {
+      "id": "d1257541207",
+      "keyword": "Gibson",
+      "title": "訳ありアウトレット Gibson Les Paul Standard 60s Figured Top Unburst エレキギター 即決 308,000円 送料無料 0 7日 未使用",
+      "price": 308000,
+      "buyout": 308000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/d1257541207"
+    },
+    {
+      "id": "m1257532730",
+      "keyword": "Gibson",
+      "title": "中古 アコースティックギター Gibson Blues King Vintage Sunburst Script(筆記体）ロゴ 2004年製 ギブソン ブルースキング 即決 198,000円 送料無料 0 7日",
+      "price": 198000,
+      "buyout": 198000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/m1257532730"
+    },
+    {
+      "id": "g1257532741",
+      "keyword": "Gibson",
+      "title": "訳ありアウトレット Gibson Custom Shop ギブソン カスタムショップ 1958 Les Paul Standard Reissue VOS Bourbon Burst エレキギター 即決 598,000円 送料無料 0 6日 未使用",
+      "price": 598000,
+      "buyout": 598000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/g1257532741"
+    },
+    {
+      "id": "e1257534877",
+      "keyword": "Gibson",
+      "title": "Gibson ギブソン Les Paul Studio Double Trouble Dirty Lemon Burst レスポール スタジオ エレキギター 即決 217,800円 送料無料 0 6日 未使用",
+      "price": 217800,
+      "buyout": 217800,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/e1257534877"
+    },
+    {
+      "id": "s1257539093",
+      "keyword": "Gibson",
+      "title": "Gibson Custom Shop ギブソン カスタムショップ 1960 Les Paul Special Double Cut Reissue VOS TV Yellow エレキギター 即決 533,500円 送料無料 0 6日 未使用",
+      "price": 533500,
+      "buyout": 533500,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/s1257539093"
+    },
+    {
+      "id": "h1257515442",
+      "keyword": "Gibson",
+      "title": "Gibson Custom Shop Murphy Lab 1942 Banner J-45 Vintage Sunburst Light Aged アコースティックギター 即決 943,800円 送料無料 0 6日 未使用",
+      "price": 943800,
+      "buyout": 943800,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/h1257515442"
+    },
+    {
+      "id": "o1257531078",
+      "keyword": "Gibson",
+      "title": "Gibson Les Paul Custom 70s Ebony 即決 528,000円 ＋送料0円〜 0 7日 未使用",
+      "price": 528000,
+      "buyout": 528000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/o1257531078"
+    },
+    {
+      "id": "l1257526172",
+      "keyword": "Gibson",
+      "title": "[美品] Gibson Les Paul Standard 60s Unburst 黄金期のスタイルを継承 [WMN94]【梅田店在庫】 現在 277,977円 即決 277,999円 ＋送料2,780円 0 2日",
+      "price": 277977,
+      "buyout": 277999,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/l1257526172"
+    },
+    {
+      "id": "q1257507185",
+      "keyword": "Gibson",
+      "title": "中古 アコースティックギター Gibson Dove NAT 1994年製 100周年ラベル ギブソン ダブ 即決 398,000円 送料無料 0 6日",
+      "price": 398000,
+      "buyout": 398000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/q1257507185"
+    },
+    {
+      "id": "g1257516076",
+      "keyword": "Gibson",
+      "title": "【01】Gibson ギブソン J-45 Standard 2021 ギター 音出し確認済 中古 現状品 ■ 261217N3001 現在 181,500円 ＋送料5,890円 0 3日",
+      "price": 181500,
+      "buyout": null,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/g1257516076"
+    },
+    {
+      "id": "w1257516056",
+      "keyword": "Gibson",
+      "title": "Gibson Les Paul Custom w/ Ebony Fingerboard Gloss Ebony ギブソン レスポール カスタム エボニー 即決 698,500円 送料無料 0 6日 未使用",
+      "price": 698500,
+      "buyout": 698500,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/w1257516056"
+    },
+    {
+      "id": "m1257510500",
+      "keyword": "Gibson",
+      "title": "中古 エレキギター Gibson Flying V 2017 T Ebony 2017年製 ギブソン フライングV Traditional Dirty Fingersピックアップ搭載モデル 即決 220,000円 送料無料 0 6日",
       "price": 220000,
-      "buyout": null,
+      "buyout": 220000,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/v1257458252"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/m1257510500"
     },
     {
-      "id": "k1257453418",
+      "id": "t1257500977",
       "keyword": "Gibson",
-      "title": "Gibson Les Paul Traditional 2016 ワインレッド レスポール ハードケース付 USA 即決 228,000円 送料無料 0 6日",
+      "title": "GIBSON ギブソン 1958 J-200 アコースティックギター アコギ サンバースト系 シリアルNo.92147087 ハードケース付■簡易検査品 現在 167,200円 ＋送料2,840円 3 3日",
+      "price": 167200,
+      "buyout": null,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/t1257500977"
+    },
+    {
+      "id": "g1257501726",
+      "keyword": "Gibson",
+      "title": "中古 レスポールベース Gibson ギブソン Les Paul Standard Bass Honey Burst 2005年製 エレキベース 即決 220,000円 送料無料 0 6日",
+      "price": 220000,
+      "buyout": 220000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/g1257501726"
+    },
+    {
+      "id": "e1257496997",
+      "keyword": "Gibson",
+      "title": "Gibson Les Paul Traditional 2016年製 レスポール ワインレッド USA ハードケース付き 即決 228,000円 送料無料 0 6日",
       "price": 228000,
       "buyout": 228000,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/k1257453418"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/e1257496997"
     },
     {
-      "id": "f1257272952",
-      "keyword": "Gibson",
-      "title": "【G】Gibson USA Les Paul Standard HP-II Blood Orange Fade ギブソン レスポール ハードケース付き 3304385 現在 133,100円 22時29分に終了",
-      "price": 133100,
+      "id": "x1257534335",
+      "keyword": "PRS",
+      "title": "Paul Reed Smith Custom 24 10Top Whale Blue【2012年製】中古品 即決 330,000円 ＋送料1,870円 0 6日",
+      "price": 330000,
+      "buyout": 330000,
+      "end": null,
+      "url": "https://auctions.yahoo.co.jp/jp/auction/x1257534335"
+    },
+    {
+      "id": "p1257271198",
+      "keyword": "Quad Cortex",
+      "title": "【 C 】K4453 Neural Quad Cortex マルチエフェクター ニューラル 3362511 現在 125,400円 ＋送料1,530円 54 6時間",
+      "price": 125400,
       "buyout": null,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/f1257272952"
-    },
-    {
-      "id": "m1198659486",
-      "keyword": "Gibson",
-      "title": "値下げ！格安！Gibson DSM SONGMAKER ナチュラルカラー 国内未発売品 シングルコイル後付け ドレットノート エレアコ 現在 105,000円 58 11時間",
-      "price": 105000,
-      "buyout": null,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/m1198659486"
-    },
-    {
-      "id": "s1257422298",
-      "keyword": "Gibson",
-      "title": "【C】GIBSON Kirk Hammett Greeny LesPaul Standard エレキギター #205250109 ギブソン 10017174 現在 111,100円 即決 363,000円 ＋送料3,360円 43 4日",
-      "price": 111100,
-      "buyout": 363000,
-      "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/s1257422298"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/p1257271198"
     }
   ],
   "errors": [],
   "counts": {
     "Tyler": {
-      "pages": 1,
-      "links": 49,
-      "parsed": 49,
-      "qualifying": 3,
+      "pages": 6,
+      "links": 289,
+      "parsed": 289,
+      "qualifying": 10,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?n=50&s1=new&o1=d",
-          "links": 49,
-          "unique_added": 49
+          "links": 60,
+          "unique_added": 60
+        },
+        {
+          "page": 2,
+          "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=51&n=50&s1=new&o1=d",
+          "links": 53,
+          "unique_added": 41
+        },
+        {
+          "page": 3,
+          "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=101&n=50&s1=new&o1=d",
+          "links": 60,
+          "unique_added": 47
+        },
+        {
+          "page": 4,
+          "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=151&n=50&s1=new&o1=d",
+          "links": 61,
+          "unique_added": 48
+        },
+        {
+          "page": 5,
+          "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=201&n=50&s1=new&o1=d",
+          "links": 60,
+          "unique_added": 47
+        },
+        {
+          "page": 6,
+          "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=251&n=50&s1=new&o1=d",
+          "links": 59,
+          "unique_added": 46
         }
       ]
     },
     "Gibson": {
-      "pages": 6,
-      "links": 286,
-      "parsed": 286,
-      "qualifying": 56,
+      "pages": 5,
+      "links": 245,
+      "parsed": 245,
+      "qualifying": 61,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?n=50&s1=new&o1=d",
-          "links": 66,
-          "unique_added": 66
+          "links": 69,
+          "unique_added": 69
         },
         {
           "page": 2,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=51&n=50&s1=new&o1=d",
-          "links": 72,
-          "unique_added": 48
+          "links": 66,
+          "unique_added": 42
         },
         {
           "page": 3,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=101&n=50&s1=new&o1=d",
-          "links": 69,
-          "unique_added": 45
-        },
-        {
-          "page": 4,
-          "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=151&n=50&s1=new&o1=d",
-          "links": 65,
-          "unique_added": 41
-        },
-        {
-          "page": 5,
-          "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=201&n=50&s1=new&o1=d",
           "links": 72,
           "unique_added": 48
         },
         {
-          "page": 6,
-          "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=251&n=50&s1=new&o1=d",
-          "links": 62,
-          "unique_added": 38
+          "page": 4,
+          "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=151&n=50&s1=new&o1=d",
+          "links": 69,
+          "unique_added": 45
+        },
+        {
+          "page": 5,
+          "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=201&n=50&s1=new&o1=d",
+          "links": 41,
+          "unique_added": 41
         }
       ]
     },
     "PRS": {
-      "pages": 2,
-      "links": 84,
-      "parsed": 84,
-      "qualifying": 15,
+      "pages": 1,
+      "links": 38,
+      "parsed": 38,
+      "qualifying": 6,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/PRS/0?n=50&s1=new&o1=d",
-          "links": 51,
-          "unique_added": 51
-        },
-        {
-          "page": 2,
-          "url": "https://auctions.yahoo.co.jp/search/search/PRS/0?b=51&n=50&s1=new&o1=d",
-          "links": 48,
-          "unique_added": 33
+          "links": 38,
+          "unique_added": 38
         }
       ]
     },
     "Fender": {
       "pages": 6,
-      "links": 323,
-      "parsed": 323,
+      "links": 299,
+      "parsed": 299,
       "qualifying": 0,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Fender/0?n=50&s1=new&o1=d",
-          "links": 73,
-          "unique_added": 73
+          "links": 50,
+          "unique_added": 50
         },
         {
           "page": 2,
@@ -180,7 +315,7 @@
           "page": 5,
           "url": "https://auctions.yahoo.co.jp/search/search/Fender/0?b=201&n=50&s1=new&o1=d",
           "links": 50,
-          "unique_added": 50
+          "unique_added": 49
         },
         {
           "page": 6,
@@ -192,43 +327,49 @@
     },
     "Nord": {
       "pages": 1,
-      "links": 42,
-      "parsed": 42,
+      "links": 45,
+      "parsed": 45,
       "qualifying": 0,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Nord/0?n=50&s1=new&o1=d",
+          "links": 45,
+          "unique_added": 45
+        }
+      ]
+    },
+    "Helix": {
+      "pages": 2,
+      "links": 92,
+      "parsed": 92,
+      "qualifying": 0,
+      "page_stats": [
+        {
+          "page": 1,
+          "url": "https://auctions.yahoo.co.jp/search/search/Helix/0?n=50&s1=new&o1=d",
+          "links": 50,
+          "unique_added": 50
+        },
+        {
+          "page": 2,
+          "url": "https://auctions.yahoo.co.jp/search/search/Helix/0?b=51&n=50&s1=new&o1=d",
           "links": 42,
           "unique_added": 42
         }
       ]
     },
-    "Helix": {
+    "Quad Cortex": {
       "pages": 1,
-      "links": 44,
-      "parsed": 44,
+      "links": 28,
+      "parsed": 28,
       "qualifying": 1,
       "page_stats": [
         {
           "page": 1,
-          "url": "https://auctions.yahoo.co.jp/search/search/Helix/0?n=50&s1=new&o1=d",
-          "links": 44,
-          "unique_added": 44
-        }
-      ]
-    },
-    "Quad Cortex": {
-      "pages": 1,
-      "links": 27,
-      "parsed": 27,
-      "qualifying": 0,
-      "page_stats": [
-        {
-          "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Quad%20Cortex/0?n=50&s1=new&o1=d",
-          "links": 27,
-          "unique_added": 27
+          "links": 28,
+          "unique_added": 28
         }
       ]
     },
@@ -247,7 +388,7 @@
       ]
     }
   },
-  "seen_count": 2673,
+  "seen_count": 2693,
   "initialized_keywords": [
     "Fender",
     "Fractal",
