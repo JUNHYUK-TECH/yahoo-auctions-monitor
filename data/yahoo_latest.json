@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-25T21:43:14.234238+00:00",
+  "checked_at": "2026-12-26T01:52:51.469316+00:00",
   "new": [
     {
-      "id": "h1257692401",
-      "keyword": "PRS",
-      "title": "Paul Reed Smith CE24 Maple Black 2011 made in USA PRS 現在 175,000円 ＋送料2,530円 0 17時間",
-      "price": 175000,
+      "id": "m1245768761",
+      "keyword": "Gibson",
+      "title": "[良品] Gibson Les Paul Standard 伝統的なLes Paulサウンドにモダンな演奏性と機能性を融合 2011年製 [UMN53]【梅田店在庫】 現在 277,977円 22時2分に終了",
+      "price": 277977,
       "buyout": null,
       "end": null,
-      "url": "https://auctions.yahoo.co.jp/jp/auction/h1257692401"
+      "url": "https://auctions.yahoo.co.jp/jp/auction/m1245768761"
     }
   ],
   "errors": [],
   "counts": {
     "Tyler": {
       "pages": 6,
-      "links": 293,
-      "parsed": 293,
+      "links": 292,
+      "parsed": 292,
       "qualifying": 8,
       "page_stats": [
         {
@@ -30,19 +30,19 @@
           "page": 2,
           "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=51&n=50&s1=new&o1=d",
           "links": 62,
-          "unique_added": 49
+          "unique_added": 48
         },
         {
           "page": 3,
           "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=101&n=50&s1=new&o1=d",
-          "links": 56,
-          "unique_added": 43
+          "links": 58,
+          "unique_added": 45
         },
         {
           "page": 4,
           "url": "https://auctions.yahoo.co.jp/search/search/Tyler/0?b=151&n=50&s1=new&o1=d",
-          "links": 58,
-          "unique_added": 45
+          "links": 56,
+          "unique_added": 43
         },
         {
           "page": 5,
@@ -60,9 +60,9 @@
     },
     "Gibson": {
       "pages": 5,
-      "links": 242,
-      "parsed": 242,
-      "qualifying": 62,
+      "links": 241,
+      "parsed": 241,
+      "qualifying": 58,
       "page_stats": [
         {
           "page": 1,
@@ -73,52 +73,58 @@
         {
           "page": 2,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=51&n=50&s1=new&o1=d",
-          "links": 71,
-          "unique_added": 52
+          "links": 70,
+          "unique_added": 48
         },
         {
           "page": 3,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=101&n=50&s1=new&o1=d",
-          "links": 63,
-          "unique_added": 40
+          "links": 67,
+          "unique_added": 44
         },
         {
           "page": 4,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=151&n=50&s1=new&o1=d",
-          "links": 65,
-          "unique_added": 41
+          "links": 62,
+          "unique_added": 39
         },
         {
           "page": 5,
           "url": "https://auctions.yahoo.co.jp/search/search/Gibson/0?b=201&n=50&s1=new&o1=d",
-          "links": 48,
-          "unique_added": 48
+          "links": 49,
+          "unique_added": 49
         }
       ]
     },
     "PRS": {
       "pages": 1,
-      "links": 40,
-      "parsed": 40,
+      "links": 39,
+      "parsed": 39,
       "qualifying": 8,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/PRS/0?n=50&s1=new&o1=d",
-          "links": 40,
-          "unique_added": 40
+          "links": 39,
+          "unique_added": 39
         }
       ]
     },
     "Fender": {
-      "pages": 1,
-      "links": 49,
-      "parsed": 49,
+      "pages": 2,
+      "links": 99,
+      "parsed": 99,
       "qualifying": 0,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Fender/0?n=50&s1=new&o1=d",
+          "links": 50,
+          "unique_added": 50
+        },
+        {
+          "page": 2,
+          "url": "https://auctions.yahoo.co.jp/search/search/Fender/0?b=51&n=50&s1=new&o1=d",
           "links": 49,
           "unique_added": 49
         }
@@ -126,15 +132,15 @@
     },
     "Nord": {
       "pages": 1,
-      "links": 46,
-      "parsed": 46,
+      "links": 49,
+      "parsed": 49,
       "qualifying": 0,
       "page_stats": [
         {
           "page": 1,
           "url": "https://auctions.yahoo.co.jp/search/search/Nord/0?n=50&s1=new&o1=d",
-          "links": 46,
-          "unique_added": 46
+          "links": 49,
+          "unique_added": 49
         }
       ]
     },
@@ -181,7 +187,7 @@
       ]
     }
   },
-  "seen_count": 2743,
+  "seen_count": 2744,
   "initialized_keywords": [
     "Fender",
     "Fractal",
